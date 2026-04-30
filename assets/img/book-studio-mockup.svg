@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1700" viewBox="0 0 1400 1700">
+<defs>
+  <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#116b72"/>
+    <stop offset=".45" stop-color="#073f46"/>
+    <stop offset="1" stop-color="#031f24"/>
+  </linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff9ef"/>
+    <stop offset="1" stop-color="#ead9bd"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="42" stdDeviation="42" flood-color="#031f24" flood-opacity=".32"/>
+  </filter>
+</defs>
+<rect width="1400" height="1700" fill="none"/>
+<g filter="url(#shadow)" transform="translate(270 150) rotate(3 430 700)">
+  <path d="M88 0h720c48 0 88 40 88 88v1288c0 48-40 88-88 88H88c-48 0-88-40-88-88V88C0 40 40 0 88 0Z" fill="url(#paper)"/>
+  <path d="M0 0h788c48 0 88 40 88 88v1288c0 48-40 88-88 88H0V0Z" fill="url(#cover)"/>
+  <rect x="0" y="0" width="92" height="1464" fill="#02191e" opacity=".58"/>
+  <circle cx="690" cy="210" r="82" fill="#ff8a5b" opacity=".94"/>
+  <rect x="150" y="140" width="180" height="11" rx="6" fill="#ffd9bf"/>
+  <rect x="150" y="178" width="330" height="11" rx="6" fill="#ffd9bf" opacity=".35"/>
+  <text x="150" y="345" font-family="Georgia, serif" font-size="88" fill="#fff9ef">New Book</text>
+  <text x="150" y="455" font-family="Georgia, serif" font-size="88" fill="#fff9ef">In Progress</text>
+  <text x="150" y="1250" font-family="Arial, sans-serif" font-size="32" letter-spacing="8" fill="#ffd9bf">FORTHCOMING</text>
+  <text x="150" y="1310" font-family="Arial, sans-serif" font-size="30" letter-spacing="6" fill="#fff9ef">DAVID SADKER</text>
+</g>
+</svg>
